@@ -1,6 +1,6 @@
 cask "spake" do
-  version "1.0.7"
-  sha256 "11499ceaf1ca72fb2ef14b14a4091c50f6b72d3375f81698fe671a89d8706b28"
+  version "1.0.8"
+  sha256 "ea3fe5802caa133f0922938d88cbb82ffd446c6fc5af388dc8a8a62a5bbecb0d"
 
   url "https://spake.app/download/Spake-#{version}-arm64.zip"
   name "Spake"
